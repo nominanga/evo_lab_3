@@ -1,0 +1,6 @@
+{
+  "runs": 20, "seed_base": 1000, "data": "data.csv",
+  "pop_size": 40, "generations": 75, "tournament_k": 3,
+  "crossover_prob": 0.8, "mutation_prob": 0.45,
+  "max_rules": 4, "max_conditions": 2, "thresholds": [2, 5, 8], "penalty": 0.008
+}

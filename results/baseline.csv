@@ -1,0 +1,2 @@
+complexity,train_accuracy,test_accuracy,fitness,rules,evals
+2,0.696875,0.78125,0.680875,"[[[2, "">="", 5]]]",18
