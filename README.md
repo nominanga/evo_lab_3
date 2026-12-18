@@ -25,6 +25,13 @@ python3 run_experiments.py --config config.json --runs 20 --seed-base 1000 --out
 
 ## Результаты и быстрая проверка
 
+[График результатов по seed](results/test_accuracy.png) и [график точности трёх моделей](results/complexity.png) строятся из готовых CSV. Для их воспроизведения выполните из папки ЛР3 следующие команды. В окружении ЛР1 Matplotlib уже установлен, поэтому достаточно второй команды с Python из этого окружения.
+
+```bash
+python3 -m pip install matplotlib==3.10.9
+python3 plot_results.py
+```
+
 | Файл | Содержимое |
 |---|---|
 | [ga_runs.csv](results/ga_runs.csv) | 20 итоговых моделей с seed, точностью, сложностью, фитнесом, числом оценок и временем |
